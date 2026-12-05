@@ -3,6 +3,18 @@
 Community-maintained firmware builds for Buchla 200e modules. This repository holds **releases only**:
 the firmware images, their checksums, and the documentation for each release.
 
+> **Notice (2026-12-04): bus Copy/Exchange commands can damage flash.** The 200e bus preset commands Copy (0x07) and
+> Exchange (0x08) carry slot numbers that stock Buchla firmware never range-checks, and neither do the community builds
+> listed below except **227e 30.1C2**. A corrupted bus frame (for example one cut short by bus noise or a misbehaving
+> device) can be read as one of these commands by every module that has **Remote** enabled. Depending on the module it can
+> rewrite presets outside the bank or wipe the bank, overwrite calibration data (for example the 259e factory calibration),
+> or loop forever erasing and rewriting flash until power-off. On the **223A/223M, 291e, 250e, 225e, 261e and 206e/207e**
+> it can overwrite the module's startup code, which can leave the module unable to boot.
+>
+> Until fixed builds are listed here: turn **Remote off** on modules when you are not using bus preset functions, avoid
+> sending bus MIDI (for example a MIDI-to-bus thru) on a busy bus, and keep preset and calibration backups. Builds with
+> range checks are being prepared and tested; each will be added to the table below when published.
+
 | Module | Release | Based on | Status |
 |---|---|---|---|
 | 272e Polyphonic Tuner | [31.0C1](272e/31.0C1/RELEASE-NOTES.md) | Buchla 272E **31.0b1** | release candidate |
