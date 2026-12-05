@@ -60,6 +60,14 @@
           "id": "30.5AC1",
           "notes_url": "https://github.com/auxren/Buchla_Community_FW_Releases/blob/main/210e/30.5AC1/RELEASE-NOTES.md",
           "tested_on_hardware": false
+        },
+        {
+          "announced": "30.5AC3",
+          "hex_sha256": "43e998e255e9927d0a5b495e7060797b08e8582f42c68c1b5be0920950ad967c",
+          "hex_url": "https://raw.githubusercontent.com/auxren/Buchla_Community_FW_Releases/main/210e/30.5AC3/210Ev305A_30.5AC3.hex",
+          "id": "30.5AC3",
+          "notes_url": "https://github.com/auxren/Buchla_Community_FW_Releases/blob/main/210e/30.5AC3/RELEASE-NOTES.md",
+          "tested_on_hardware": false
         }
       ],
       "model": "210e"
@@ -279,6 +287,14 @@
           "id": "30.2C1",
           "notes_url": "https://github.com/auxren/Buchla_Community_FW_Releases/blob/main/252e/30.2C1/RELEASE-NOTES.md",
           "tested_on_hardware": false
+        },
+        {
+          "announced": "30.2C2 ",
+          "hex_sha256": "ecfd1d7d033e717e06bab9fc5de168de1f07ef6fe91b699007b30707dba2c51c",
+          "hex_url": "https://raw.githubusercontent.com/auxren/Buchla_Community_FW_Releases/main/252e/30.2C2/252Ev302_30.2C2.hex",
+          "id": "30.2C2",
+          "notes_url": "https://github.com/auxren/Buchla_Community_FW_Releases/blob/main/252e/30.2C2/RELEASE-NOTES.md",
+          "tested_on_hardware": false
         }
       ],
       "model": "252e"
@@ -324,6 +340,14 @@
           "id": "30.2C1",
           "notes_url": "https://github.com/auxren/Buchla_Community_FW_Releases/blob/main/257e/30.2C1/RELEASE-NOTES.md",
           "tested_on_hardware": true
+        },
+        {
+          "announced": "30.2C2 ",
+          "hex_sha256": "91bb271a6336194a4627f9dced2d458f7f76fb392deff807f28a9ccd06b3400c",
+          "hex_url": "https://raw.githubusercontent.com/auxren/Buchla_Community_FW_Releases/main/257e/30.2C2/257Ev302_30.2C2.hex",
+          "id": "30.2C2",
+          "notes_url": "https://github.com/auxren/Buchla_Community_FW_Releases/blob/main/257e/30.2C2/RELEASE-NOTES.md",
+          "tested_on_hardware": false
         }
       ],
       "model": "257e"
@@ -476,6 +500,14 @@
           "id": "30.1C1",
           "notes_url": "https://github.com/auxren/Buchla_Community_FW_Releases/blob/main/267e/30.1C1/RELEASE-NOTES.md",
           "tested_on_hardware": true
+        },
+        {
+          "announced": "30.1C2 ",
+          "hex_sha256": "1664c1f6d50edb57fb17247feaf0148c6e502a95477c8934d356707416856244",
+          "hex_url": "https://raw.githubusercontent.com/auxren/Buchla_Community_FW_Releases/main/267e/30.1C2/267Ev301_30.1C2.hex",
+          "id": "30.1C2",
+          "notes_url": "https://github.com/auxren/Buchla_Community_FW_Releases/blob/main/267e/30.1C2/RELEASE-NOTES.md",
+          "tested_on_hardware": false
         }
       ],
       "model": "267e"
