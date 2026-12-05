@@ -5,7 +5,7 @@
 Everything not listed under [Fixed bugs](FIXED-BUGS.md) is byte-for-byte Buchla's 30.9. The version this build reports
 (the module's version announcement on the bus) is **30.9C1**; the number is Buchla's version followed by `C` (a community build made with Claude) and a revision number, so the module always says what it is based on.
 
-**Status: release candidate, not yet run on hardware.** See [Test status](#test-status).
+**Status: superseded by [30.9C2](../30.9C2/RELEASE-NOTES.md), which adds a range check on the bus Copy and Exchange commands.** The original status text follows: release candidate, not yet run on hardware. See [Test status](#test-status).
 
 ## Files
 | file | what | sha256 |
