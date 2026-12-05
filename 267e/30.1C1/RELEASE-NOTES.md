@@ -5,7 +5,7 @@ Everything not listed under [Fixed bugs](FIXED-BUGS.md) is byte-for-byte Buchla'
 (the module's version announcement on the bus) is **30.1C1**; the number is Buchla's version followed by `C` (a community build
 made with Claude) and a revision number, so the module always says what it is based on.
 
-**Status: release candidate, flashed and checked on one 267e.** See [Test status](#test-status).
+**Status: superseded by [30.1C2](../30.1C2/RELEASE-NOTES.md), which adds a range check on the bus Copy and Exchange commands.** The original status text follows: release candidate, flashed and checked on one 267e. See [Test status](#test-status).
 
 > **If your 267e reports version 30.2, do not install this.** This build is made from Buchla's published 30.1. Some modules carry a
 > later firmware, 30.2, which is not among Buchla's downloads and which we do not have. Installing this build replaces it, there is

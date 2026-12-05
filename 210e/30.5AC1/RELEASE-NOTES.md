@@ -5,7 +5,7 @@
 Everything not listed under [Fixed bugs](FIXED-BUGS.md) is byte-for-byte Buchla's 30.5A. The version this build reports
 (the module's version announcement on the bus) is **30.5AC1**; the number is Buchla's version followed by `C` (a community build made with Claude) and a revision number, so the module always says what it is based on.
 
-**Status: release candidate, not yet run on hardware.** See [Test status](#test-status).
+**Status: superseded by [30.5AC3](../30.5AC3/RELEASE-NOTES.md), which stops encoder values skipping off 0 and max and adds a range check on the bus Copy and Exchange commands.** The original status text follows: release candidate, not yet run on hardware. See [Test status](#test-status).
 
 ## Files
 | file | what | sha256 |

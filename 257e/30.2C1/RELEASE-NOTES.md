@@ -5,7 +5,7 @@
 The application is byte-for-byte Buchla's 30.2 except for what is listed under [Fixed bugs](FIXED-BUGS.md). The version this build
 reports (the module's version announcement on the bus) is **30.2C1**; the number is Buchla's version followed by `C` (a community build made with Claude) and a revision number, so the module always says what it is based on.
 
-**Status: pre-release (release candidate 1), flashed on one module 2026-11-19; the fixes themselves are not yet checked on hardware.** See [Test status](#test-status).
+**Status: superseded by [30.2C2](../30.2C2/RELEASE-NOTES.md), which adds a range check on the bus Copy and Exchange commands.** The original status text follows: pre-release (release candidate 1), flashed on one module 2026-11-19; the fixes themselves are not yet checked on hardware. See [Test status](#test-status).
 
 ## Files
 | file | what | sha256 |
