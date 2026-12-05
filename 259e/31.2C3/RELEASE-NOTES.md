@@ -6,7 +6,7 @@
 [Fixed bugs](FIXED-BUGS.md) is byte-for-byte Buchla's 31.2. The version this build reports (the panel's version
 announcement on the bus) is **31.2C3**.
 
-**Status: release candidate, tested on hardware.** Flashed and checked on one 259e on 2026-10-20, including the new part:
+**Status: superseded by [31.2C9](../31.2C9/RELEASE-NOTES.md), which adds bus receive hardening with a Copy/Exchange range check, a timbre scan mode, CV calibration of the pitch inputs and custom transfer tables.** The original status text follows: release candidate, tested on hardware. Flashed and checked on one 259e on 2026-10-20, including the new part:
 the remembered choice. See [Test status](#test-status).
 
 ## Files

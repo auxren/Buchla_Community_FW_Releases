@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "modules": [
     {
       "addrs": [
@@ -405,6 +405,14 @@
           "hex_url": "https://raw.githubusercontent.com/auxren/Buchla_Community_FW_Releases/main/259e/31.2C3/259Ev312_31.2C3.hex",
           "id": "31.2C3",
           "notes_url": "https://github.com/auxren/Buchla_Community_FW_Releases/blob/main/259e/31.2C3/RELEASE-NOTES.md",
+          "tested_on_hardware": true
+        },
+        {
+          "announced": "31.2C9 ",
+          "hex_sha256": "b89209673f7da75ebbf78333a46777e59d05a845609051ddd283aeb50e4033d2",
+          "hex_url": "https://raw.githubusercontent.com/auxren/Buchla_Community_FW_Releases/main/259e/31.2C9/259Ev312_31.2C9.hex",
+          "id": "31.2C9",
+          "notes_url": "https://github.com/auxren/Buchla_Community_FW_Releases/blob/main/259e/31.2C9/RELEASE-NOTES.md",
           "tested_on_hardware": true
         }
       ],

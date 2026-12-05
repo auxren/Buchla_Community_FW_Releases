@@ -13,14 +13,15 @@ the firmware images, their checksums, and the documentation for each release.
 >
 > **Fixed builds now available** (the slot numbers are range-checked and out-of-range commands are ignored with no flash
 > write; commands inside the bank behave as before): **291e 30.1C2, 250e 30.6C2, 225e 30.9C2, 260e 30.1C2, 272e 31.0C3,
-> 226h 30.1C2, 252e 30.2C2, 257e 30.2C2, 267e 30.1C2, 210e 30.5AC3 and 251e 30.7C6**. **227e 30.1C2** already had the check. The ten
-> builds other than the 251e are release candidates, emulator-verified and independently reviewed, **not yet run on hardware**
+> 226h 30.1C2, 252e 30.2C2, 257e 30.2C2, 267e 30.1C2, 210e 30.5AC3, 251e 30.7C6 and 259e 31.2C9**. **227e 30.1C2** already had the check. The ten
+> builds other than the 251e and 259e are release candidates, emulator-verified and independently reviewed, **not yet run on hardware**
 > (for the 272e see its table row). They
 > replace the earlier builds of the same modules, which do not have the check. (The 210e build also includes a separate
 > encoder change, see its release notes.) The 251e 30.7C6 is also independently reviewed and emulator-verified, and its check
-> was verified on one module on 2026-12-04 (see its table row).
+> was verified on one module on 2026-12-04 (see its table row). The 259e 31.2C9 is emulator-verified (its range check has not been sent to a 259e on hardware) and
+> ran on one module with bus frames cut short and no freeze (see its table row).
 >
-> **Still pending:** the 259e (fix done, release pending). **Not affected:** the 225e's 225S
+> **Not affected:** the 225e's 225S
 > storage processor (32.3C1) does not act on these commands at all. Modules with only stock Buchla firmware and no community
 > build (**223A/223M, 261e, 206e/207e**) have no fix.
 >
@@ -31,7 +32,7 @@ the firmware images, their checksums, and the documentation for each release.
 |---|---|---|---|
 | 272e Polyphonic Tuner | [31.0C3](272e/31.0C3/RELEASE-NOTES.md) (bus-collision fixes and Copy/Exchange range check) | Buchla 272E **31.0b1** | release candidate, emulator-verified and independently reviewed; the collision fixes (from interim 31.0C2) were loaded and briefly tested on one module 2026-12-03 and the short repro passed, the Copy/Exchange range check itself is **not yet run on hardware**; replaces [31.0C1](272e/31.0C1/RELEASE-NOTES.md) |
 | 257e Control Voltage Processor | [30.2C2](257e/30.2C2/RELEASE-NOTES.md) (bus Copy/Exchange range check added) | Buchla 257E **30.2** | release candidate, emulator-verified and independently reviewed, **not yet run on hardware**; bus Copy/Exchange range check added; loading erases the module's presets; replaces [30.2C1](257e/30.2C1/RELEASE-NOTES.md) (flashed on one module 2026-11-19, its fixes not yet checked on hardware) |
-| 259e Twisted Waveform Generator | [31.2C3](259e/31.2C3/RELEASE-NOTES.md) (Original wavetables at power-up, choice remembered) | Buchla 259E **31.2** | release candidate, tested on hardware 2026-10-20 ([31.2C2](259e/31.2C2/RELEASE-NOTES.md), [31.2C1](259e/31.2C1/RELEASE-NOTES.md)) |
+| 259e Twisted Waveform Generator | [31.2C9](259e/31.2C9/RELEASE-NOTES.md) (bus receive hardening and Copy/Exchange range check, timbre scan mode on MOD TYPE + TIMBRE, CV calibration of the pitch inputs, custom transfer tables; numbering jumps from C3 because C4 to C8 were internal) | Buchla 259E **31.2** | release candidate, emulator-verified, **no independent review**; loaded on one module 2026-12-04/05: normal play, presets and calibration record intact through the load, many hours of bus MIDI with frames cut short (about 2 to 3 percent) with no freeze, and the new scan gesture entering and leaving the mode; the Copy/Exchange range check, the custom-table commands and the SYNC + TIMBRE change are **emulator-verified only**; replaces [31.2C3](259e/31.2C3/RELEASE-NOTES.md) (tested on hardware 2026-10-20; [31.2C2](259e/31.2C2/RELEASE-NOTES.md), [31.2C1](259e/31.2C1/RELEASE-NOTES.md)) |
 | 210e Control & Signal Router | [30.5AC3](210e/30.5AC3/RELEASE-NOTES.md) (encoder values no longer skip off 0 or max, and bus Copy/Exchange range check added) | Buchla 210E **30.5A** | release candidate, emulator-verified and independently reviewed, **not yet run on hardware**; neither the encoder change nor the range check has run on a module; replaces [30.5AC1](210e/30.5AC1/RELEASE-NOTES.md) |
 | 225e MIDI Decoder / Preset Manager (225E MIDI processor) | [30.9C2](225e/30.9C2/RELEASE-NOTES.md) (bus Copy/Exchange range check added) | Buchla 225E **30.9** | release candidate, emulator-verified and independently reviewed, **not yet run on hardware**; bus Copy/Exchange range check added; replaces [30.9C1](225e/30.9C1/RELEASE-NOTES.md) |
 | 225e MIDI Decoder / Preset Manager (225S storage processor) | [32.3C1](225s/32.3C1/RELEASE-NOTES.md) | Buchla 225S **32.3** | release candidate, **not yet run on hardware** |
