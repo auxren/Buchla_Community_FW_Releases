@@ -4,7 +4,7 @@
 Everything not listed under [Fixed bugs](FIXED-BUGS.md) is byte-for-byte Buchla's 31.0b1. The version this build reports
 (key code 22 and the module announcement on the bus) is **31.0C1**; the number is Buchla's version followed by `C` (a community build made with Claude) and a revision number, so the module always says what it is based on.
 
-**Status: release candidate.** Tested on one 272e on a live 200e system. See [Test status](#test-status).
+**Status: superseded by [31.0C3](../31.0C3/RELEASE-NOTES.md), which adds fixes for bus collisions and a range check on the bus Copy and Exchange commands.** The original status text follows: release candidate. Tested on one 272e on a live 200e system. See [Test status](#test-status).
 
 ## Files
 | file | what | sha256 |
