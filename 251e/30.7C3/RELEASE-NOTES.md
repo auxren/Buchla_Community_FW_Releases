@@ -6,7 +6,7 @@ Everything not listed under [Fixed bugs](FIXED-BUGS.md) is byte-for-byte Buchla'
 (the panel's version announcement on the bus) is **30.7C3**; the number is Buchla's version followed by `C` (a community build)
 and a revision number, so the module always says what it is based on.
 
-**Status: pre-release (release candidate 3), only partly tested on hardware.** Of the 11 bench checks of the sequencer fixes, 2
+**Status: superseded by [30.7C6](../30.7C6/RELEASE-NOTES.md), which adds a range check on the bus Copy and Exchange commands and two other fixes.** The original status text follows: pre-release (release candidate 3), only partly tested on hardware. Of the 11 bench checks of the sequencer fixes, 2
 passed on a real module and 9 have not been run. The calibration code in this image was loaded onto a real module and measured
 against, but **no calibration record has ever been written to a real module with this firmware**. It follows
 [30.7C2](../30.7C2/RELEASE-NOTES.md); see [Test status](#test-status). Not a stable release.

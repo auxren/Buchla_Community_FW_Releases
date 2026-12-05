@@ -13,13 +13,14 @@ the firmware images, their checksums, and the documentation for each release.
 >
 > **Fixed builds now available** (the slot numbers are range-checked and out-of-range commands are ignored with no flash
 > write; commands inside the bank behave as before): **291e 30.1C2, 250e 30.6C2, 225e 30.9C2, 260e 30.1C2, 272e 31.0C3,
-> 226h 30.1C2, 252e 30.2C2, 257e 30.2C2, 267e 30.1C2 and 210e 30.5AC3**. **227e 30.1C2** already had the check. The ten
-> builds listed here are release candidates, emulator-verified and independently reviewed, **not yet run on hardware**
+> 226h 30.1C2, 252e 30.2C2, 257e 30.2C2, 267e 30.1C2, 210e 30.5AC3 and 251e 30.7C6**. **227e 30.1C2** already had the check. The ten
+> builds other than the 251e are release candidates, emulator-verified and independently reviewed, **not yet run on hardware**
 > (for the 272e see its table row). They
 > replace the earlier builds of the same modules, which do not have the check. (The 210e build also includes a separate
-> encoder change, see its release notes.)
+> encoder change, see its release notes.) The 251e 30.7C6 is also independently reviewed and emulator-verified, and its check
+> was verified on one module on 2026-12-04 (see its table row).
 >
-> **Still pending:** the 259e (fix done, release pending) and the 251e (in progress). **Not affected:** the 225e's 225S
+> **Still pending:** the 259e (fix done, release pending). **Not affected:** the 225e's 225S
 > storage processor (32.3C1) does not act on these commands at all. Modules with only stock Buchla firmware and no community
 > build (**223A/223M, 261e, 206e/207e**) have no fix.
 >
@@ -37,7 +38,7 @@ the firmware images, their checksums, and the documentation for each release.
 | 226h Control Voltage Processor | [30.1C2](226h/30.1C2/RELEASE-NOTES.md) (bus Copy/Exchange range check added) | Buchla 226H **30.1** | release candidate, emulator-verified and independently reviewed, **not yet run on hardware**; bus Copy/Exchange range check added; replaces [30.1C1](226h/30.1C1/RELEASE-NOTES.md) |
 | 227e System Interface | [30.1C2](227e/30.1C2/RELEASE-NOTES.md) | Buchla 227E **30.1** | pre-release (release candidate 2) adding pan mode on the swirl inputs, **tested on hardware**: loaded on one module 2026-11-04, pan mode and its preset save checked and working (the notes list what is not yet verified); replaces [30.1C1](227e/30.1C1/RELEASE-NOTES.md) (flashed on one module 2026-10-20) |
 | 250e Dual Arbitrary Function Generator | [30.6C2](250e/30.6C2/RELEASE-NOTES.md) (bus Copy/Exchange range check added) | Buchla 250E **30.6b1** | release candidate, emulator-verified and independently reviewed, **not yet run on hardware**; bus Copy/Exchange range check added; replaces [30.6C1](250e/30.6C1/RELEASE-NOTES.md) |
-| 251e Quad Sequential Voltage Source | [30.7C3](251e/30.7C3/RELEASE-NOTES.md) | Buchla 251E **30.7** | pre-release (release candidate 3), **partly tested on hardware**: 2 of 11 sequencer checks passed (on an earlier build with the same sequencer code), the calibration code has been loaded and measured against but never used to write a calibration; replaces [30.7C2](251e/30.7C2/RELEASE-NOTES.md) and [30.7C1](251e/30.7C1/RELEASE-NOTES.md) |
+| 251e Quad Sequential Voltage Source | [30.7C6](251e/30.7C6/RELEASE-NOTES.md) (bus Copy/Exchange range check, sync-next ring bound and short-frame drop added; numbering jumps from C3 because C4 and C5 were internal) | Buchla 251E **30.7** | release candidate, independently reviewed and emulator-verified; loaded on one module 2026-12-04: normal play, preset RECALL and SAVE, the sync-next ring on all four sequencers and the bus Copy/Exchange range check verified on hardware; the cut-frame/short-frame handling and the calibration functions **not yet exercised on hardware**; replaces [30.7C3](251e/30.7C3/RELEASE-NOTES.md) (partly tested on hardware: 2 of 11 sequencer checks passed on an earlier build with the same sequencer code; the calibration code has been loaded and measured against but never used to write a calibration) |
 | 252e Polyphonic Rhythm Generator | [30.2C2](252e/30.2C2/RELEASE-NOTES.md) (bus Copy/Exchange range check added) | Buchla 252E **30.2** | release candidate, emulator-verified and independently reviewed, **not yet run on hardware**; bus Copy/Exchange range check added; replaces [30.2C1](252e/30.2C1/RELEASE-NOTES.md) |
 | 260e Duophonic Pitch Class Generator | [30.1C2](260e/30.1C2/RELEASE-NOTES.md) (bus Copy/Exchange range check added) | Buchla 260E **30.1** | release candidate, emulator-verified and independently reviewed, **not yet run on hardware**; bus Copy/Exchange range check added; replaces [30.1C1](260e/30.1C1/RELEASE-NOTES.md) |
 | 267e Dual Random Voltage Generator | [30.1C2](267e/30.1C2/RELEASE-NOTES.md) (external c.v. <-> random mix pot saved and recalled with presets; bus Copy/Exchange range check added) | Buchla 267E **30.1** | release candidate, emulator-verified and independently reviewed, **not yet run on hardware**; bus Copy/Exchange range check added; loading erases the module's presets. **Do not install on a module that reports 30.2**; replaces [30.1C1](267e/30.1C1/RELEASE-NOTES.md) (flashed and checked on one module 2026-11-19) |
