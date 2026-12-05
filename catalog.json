@@ -262,6 +262,14 @@
           "id": "30.7C3",
           "notes_url": "https://github.com/auxren/Buchla_Community_FW_Releases/blob/main/251e/30.7C3/RELEASE-NOTES.md",
           "tested_on_hardware": true
+        },
+        {
+          "announced": "30.7C6 ",
+          "hex_sha256": "80c609bcb8060e95aadf6418f746ad71dc188ca913b46ace798c9c24cc8e103b",
+          "hex_url": "https://raw.githubusercontent.com/auxren/Buchla_Community_FW_Releases/main/251e/30.7C6/251Ev307_30.7C6.hex",
+          "id": "30.7C6",
+          "notes_url": "https://github.com/auxren/Buchla_Community_FW_Releases/blob/main/251e/30.7C6/RELEASE-NOTES.md",
+          "tested_on_hardware": true
         }
       ],
       "model": "251e"
