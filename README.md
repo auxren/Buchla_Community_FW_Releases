@@ -3,6 +3,9 @@
 Community-maintained firmware builds for Buchla 200e modules. This repository holds **releases only**:
 the firmware images, their checksums, and the documentation for each release.
 
+User manuals for the modules (website and PDF per module) are in
+[Buchla_200e_Manuals](https://github.com/auxren/Buchla_200e_Manuals) (<https://auxren.github.io/Buchla_200e_Manuals/>).
+
 > **Notice (2026-12-04): bus Copy/Exchange commands can damage flash.** The 200e bus preset commands Copy (0x07) and
 > Exchange (0x08) carry slot numbers that stock Buchla firmware never range-checks, and neither do the community builds
 > below that are not listed as fixed here. A corrupted bus frame (for example one cut short by bus noise or a misbehaving
