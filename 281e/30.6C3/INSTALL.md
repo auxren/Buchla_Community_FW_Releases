@@ -29,7 +29,9 @@ processor's version straight after its own load.
 report 31 684 bytes with CRC-32 `ba8a3430`. A Xenomorpher with firmware-card mode can serve it; see the Xenomorphicle project.
 1. Power off the 200e system and put the card image on the stand-in following its own instructions. The stand-in must be running
    and serving before the 281e powers up.
-2. Power on the system **while holding the quadrature button of channels 1–2**; keep holding until the load has finished.
+2. Power on the system **while holding the quadrature button of channels 1–2**, and let go once the load has started (a card
+   stand-in that shows progress will show it). Do not keep holding it until the load ends: if the button is still held when the
+   new firmware starts, it saves the panel over the current preset.
 3. Power-cycle the system normally and read the version of channels 1–2 (below). It must read **30.6C3**.
 4. Make the card image available again if your stand-in turns it off after a load, then repeat steps 2 and 3 holding the
    **quadrature button of channels 3–4**, and read that processor's version.
