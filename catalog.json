@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05",
+  "generated": "2026-12-15",
   "modules": [
     {
       "addrs": [
@@ -593,7 +593,24 @@
         }
       ],
       "card": "v1",
-      "community": [],
+      "community": [
+        {
+          "announced": "30.6C1 ",
+          "hex_sha256": "0865550933bde5335237112268060593dd9315a04ac113a3781ca38929739f33",
+          "hex_url": "https://raw.githubusercontent.com/auxren/Buchla_Community_FW_Releases/main/281e/30.6C1/281Ev306_30.6C1.hex",
+          "id": "30.6C1",
+          "notes_url": "https://github.com/auxren/Buchla_Community_FW_Releases/blob/main/281e/30.6C1/RELEASE-NOTES.md",
+          "tested_on_hardware": true
+        },
+        {
+          "announced": "30.6C3 ",
+          "hex_sha256": "b232ffbfc17f13d8ba3ab66b828ecb406c439cbb9317ba406df945bbd384a11d",
+          "hex_url": "https://raw.githubusercontent.com/auxren/Buchla_Community_FW_Releases/main/281e/30.6C3/281Ev306_30.6C3.hex",
+          "id": "30.6C3",
+          "notes_url": "https://github.com/auxren/Buchla_Community_FW_Releases/blob/main/281e/30.6C3/RELEASE-NOTES.md",
+          "tested_on_hardware": true
+        }
+      ],
       "model": "281e"
     },
     {
