@@ -1,6 +1,6 @@
 # 251e Quad Sequential Voltage Source: community firmware 30.7C6.1 (experimental, unlisted)
 
-**Status: experimental. Loaded on one 251e on 2026-12-16: the four-button chord switches the stage numbering as described**
+**Status: experimental, unlisted. Loaded on one 251e on 2026-12-16: the four-button chord switches the stage numbering as described**
 
 This build is shared by direct link only. It is not listed in the README or the release catalog, and it is not a stable release.
 It will be updated here after it has been tried on a real module.
