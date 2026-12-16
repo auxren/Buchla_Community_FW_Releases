@@ -7,7 +7,7 @@ is Buchla's 30.6. The version this build reports (the module's version announcem
 30.6C2 was an internal build (its LOG light breathed instead of blinking, which made the neighbouring lights flicker); it was never
 published, so the numbering jumps from C1 to C3.
 
-**Status: release candidate, flashed on one 281e (both processors) on 2026-12-15 and partly checked on hardware: the version on both processors, the shape gesture and the mode lights, presets storing and recalling shapes, and no flicker on neighbouring lights. The curves themselves (by ear or on a scope), click-free reversal and a BACKUP/RESTORE round trip of shapes are not yet checked on the module.** The five 30.6C1 fixes were tested on the same module with 30.6C1. See [Test status](#test-status).
+**Status: release candidate, flashed on one 281e (both processors) on 2026-12-15 and checked on hardware: the version on both processors, the shape gesture and the mode lights, presets storing and recalling shapes, no flicker on neighbouring lights, and the curves themselves measured on both processors (contours, timing, click-free reversal and shape changes). A BACKUP/RESTORE round trip of shaped presets over the bus is not yet checked on the module.** The five 30.6C1 fixes were tested on the same module with 30.6C1. See [Test status](#test-status).
 
 ## Why this release
 The 281e's stages are straight-line ramps. 30.6C3 adds two curved contours, chosen from the panel with no new controls: **LOG**
@@ -52,9 +52,15 @@ Checked on that module by its owner, by hand:
 - storing and recalling presets brings the shapes back;
 - no flicker or glow on the lights next to a blinking LOG or EXP light.
 
-**Not yet checked on the module:** each curve by ear or on a scope; that a stage reversing part-way, or a shape change on a running
-envelope, is free of clicks; and a BACKUP / RESTORE round trip of shaped presets over the bus. These were checked in the lab only.
-Timing against 30.6C1 (stage times, quadrature order, pulse outputs) was also checked in the lab only.
+**Measured on the same module on 2026-12-15** (its envelope outputs recorded at 50 Hz while it cycled, about 1,060 stages):
+- every LIN, LOG and EXP rise and fall follows its curve to about 0.01 % of full scale; the two wrong curves miss by 3 to 5 %.
+  Both processors were covered (LIN and LOG on one, LOG and EXP on the other).
+- switching a channel from LIN to LOG or EXP leaves its stage times and cycle period unchanged (within 0.04 %).
+- four shape changes made on running envelopes, and five gate releases half-way up a LOG rise (sustained mode, gated by
+  bus notes), were free of clicks: the output turned or changed contour from exactly where it was.
+
+**Not yet checked on the module:** a BACKUP / RESTORE round trip of shaped presets over the bus (checked in the lab only), and
+quadrature order and pulse outputs with curved shapes (checked in the lab only).
 
 **From 30.6C1:** the five fixes were tested on the same module with 30.6C1 on 2026-12-14 (bus-MIDI notes on a bus with messages cut
 short, attack/decay time against CV, modes, quadrature, buttons, presets); see the [30.6C1 test status](../30.6C1/RELEASE-NOTES.md#test-status).

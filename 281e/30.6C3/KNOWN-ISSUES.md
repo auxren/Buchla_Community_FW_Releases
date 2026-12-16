@@ -5,8 +5,9 @@ A preset saved with a generator on LOG or EXP is misread by 30.6C1 and by Buchla
 no longer cycles. Set shapes back to LIN and save before going back; see [INSTALL.md](INSTALL.md#rollback-caveat-set-shapes-back-to-lin-first).
 
 ## Not yet checked on hardware
-Each curve by ear or on a scope, click-free reversal and shape changes on a running envelope, and a BACKUP / RESTORE round trip of
-shaped presets over the bus have been checked in the lab only. See the [release notes](RELEASE-NOTES.md#test-status).
+A BACKUP / RESTORE round trip of shaped presets over the bus, and quadrature order and pulse outputs with curved shapes, have been
+checked in the lab only. The curves, their timing and click-free changes were measured on a module; see the
+[release notes](RELEASE-NOTES.md#test-status).
 
 ## LOG and EXP respond a few microseconds later
 Drawing a curve costs the module a little more time than a straight line. Actions started from the panel or the bus (a button, a
