@@ -1,5 +1,8 @@
 # Installing 259e 31.2C9.1 (experimental)
 
+> **Do not load this build on a module that has run any 31.3 firmware** (Buchla's 31.3 or community 31.3C1). It would erase all 30 presets and
+> the factory calibration. Load [31.2C10](../31.2C10/RELEASE-NOTES.md) first.
+
 **Before you start:** take a BACKUP of your presets, and keep the community build [31.2C9](../31.2C9/INSTALL.md) and Buchla's
 own 259E 31.2 (from buchla.com) on hand so you can go back. This is an experimental build that has not yet been loaded on a module:
 flash it only on a module you can afford to reflash. Do not flash while the 200e system is under power if your tool warns you not to.

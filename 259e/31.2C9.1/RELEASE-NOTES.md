@@ -1,5 +1,8 @@
 # 259e Twisted Waveform Generator: community firmware 31.2C9.1 (experimental, unlisted)
 
+> **Do not load this build on a module that has run any 31.3 firmware** (Buchla's 31.3 or community 31.3C1). It would erase all 30 presets and
+> the factory calibration. Load [31.2C10](../31.2C10/RELEASE-NOTES.md) first.
+
 **Status: experimental, unlisted. Not yet loaded on a module.**
 
 This build is shared by direct link only. It is not listed in the README or the release catalog, and it is not a stable

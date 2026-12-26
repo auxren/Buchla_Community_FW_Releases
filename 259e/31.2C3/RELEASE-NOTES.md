@@ -1,5 +1,8 @@
 # 259e Twisted Waveform Generator — Community firmware 31.2C3 (release candidate 3)
 
+> **Do not load this build on a module that has run any 31.3 firmware** (Buchla's 31.3 or community 31.3C1). It would erase all 30 presets and
+> the factory calibration. Load [31.2C10](../31.2C10/RELEASE-NOTES.md) first.
+
 **Based on:** Buchla 259E firmware **31.2** (`259E_312.hex`, 11/26/2024, sha256
 `556a839b2b0216bbf4e23ba596b0b7a92c202e702438018cf7c39adf5b20c096`), via community
 [31.2C1](../31.2C1/RELEASE-NOTES.md) and [31.2C2](../31.2C2/RELEASE-NOTES.md). Everything not listed under
