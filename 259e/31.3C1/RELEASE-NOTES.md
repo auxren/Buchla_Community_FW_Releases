@@ -1,5 +1,8 @@
 # 259e Twisted Waveform Generator — Community firmware 31.3C1 (release candidate 1)
 
+> **This build ignores MIDI from a 225e.** Notes, pitch bend and fine tune sent by a 225e over the bus do nothing. Preset changes work.
+> Fixed in [31.3C2](../31.3C2/RELEASE-NOTES.md).
+
 > **Read this before installing.** Any 31.3 firmware, Buchla's own included, converts the presets the first time it starts.
 > If you later load an older 31.2 firmware (Buchla's 31.2, or community 31.2C1 to 31.2C9.1), **that older firmware erases all 30
 > presets and the factory calibration.** The only safe way back is [31.2C10](../31.2C10/RELEASE-NOTES.md). Take a BACKUP of your

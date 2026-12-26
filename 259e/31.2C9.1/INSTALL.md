@@ -1,5 +1,8 @@
 # Installing 259e 31.2C9.1 (experimental)
 
+> **This build ignores MIDI from a 225e.** Notes, pitch bend and fine tune sent by a 225e over the bus do nothing. Preset changes work.
+> Fixed in [31.2C11](../31.2C11/RELEASE-NOTES.md), which does not have the wider WARP range.
+
 > **Do not load this build on a module that has run any 31.3 firmware** (Buchla's 31.3 or community 31.3C1). It would erase all 30 presets and
 > the factory calibration. Load [31.2C10](../31.2C10/RELEASE-NOTES.md) first.
 

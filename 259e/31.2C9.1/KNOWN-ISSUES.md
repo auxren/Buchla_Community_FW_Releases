@@ -1,5 +1,8 @@
 # Known issues: 259e 31.2C9.1
 
+> **This build ignores MIDI from a 225e.** Notes, pitch bend and fine tune sent by a 225e over the bus do nothing. Preset changes work.
+> Fixed in [31.2C11](../31.2C11/RELEASE-NOTES.md), which does not have the wider WARP range.
+
 Everything in the [31.2C9 known issues](../31.2C9/KNOWN-ISSUES.md) applies to this build as well. In addition:
 
 - **Modulation into WARP while knob plus CV are already past full (unconfirmed).** This applies when the modulation

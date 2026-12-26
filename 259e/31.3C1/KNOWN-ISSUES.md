@@ -1,5 +1,8 @@
 # Known issues — 259e 31.3C1
 
+> **This build ignores MIDI from a 225e.** Notes, pitch bend and fine tune sent by a 225e over the bus do nothing. Preset changes work.
+> Fixed in [31.3C2](../31.3C2/RELEASE-NOTES.md).
+
 ## Going back to an older 31.2 firmware erases presets and calibration
 This applies to every 31.3 firmware, Buchla's own included. Buchla's 31.2 and community 31.2C1 to 31.2C9.1 take a module that has run
 31.3 for a blank one, and rewrite all 30 presets and the factory calibration with defaults. **Load [31.2C10](../31.2C10/RELEASE-NOTES.md)

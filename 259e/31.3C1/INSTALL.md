@@ -1,5 +1,8 @@
 # Installing 259e 31.3C1
 
+> **This build ignores MIDI from a 225e.** Notes, pitch bend and fine tune sent by a 225e over the bus do nothing. Preset changes work.
+> Fixed in [31.3C2](../31.3C2/RELEASE-NOTES.md).
+
 > **Going back needs care.** After any 31.3 firmware, the only safe 31.2 firmware is [31.2C10](../31.2C10/RELEASE-NOTES.md). Download it now, so you
 > have it if you want to return.
 

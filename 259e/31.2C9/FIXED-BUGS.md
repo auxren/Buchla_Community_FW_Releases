@@ -25,7 +25,8 @@ reached them in the emulator. Also on the stock 31.2: Copy (0x07) and Exchange (
 **What you may notice.** A hand-made frame (for example from a raw-frame command) with a wrong length byte, a wrong source or a slot
 outside the bank now does nothing and there is no error reply (the bus command has none). A frame split over two bus transactions is
 now discarded. Every frame sent by the Xenomorpher, the WPM, the Bus Buccaneer and Buchla's preset managers was already the right
-length, so normal use is unaffected.
+length. **Correction (2026-12-26):** MIDI from a 225e names no sender, so this build drops it. Fixed in
+[31.2C11](../31.2C11/RELEASE-NOTES.md).
 **Verification.** 212 emulator checks against the module's own receive interrupt, ring pop and dispatcher, which fail on 31.2C6 and
 31.2C7 and pass here; eight mutation checks (each fix removed in turn makes its section fail). Hardware: see the
 [release notes](RELEASE-NOTES.md#test-status); the range check itself has not been exercised on a 259e.

@@ -1,5 +1,8 @@
 # 259e Twisted Waveform Generator — Community firmware 31.2C10 (release candidate 10)
 
+> **This build ignores MIDI from a 225e.** Notes, pitch bend and fine tune sent by a 225e over the bus do nothing. Preset changes work.
+> Fixed in [31.2C11](../31.2C11/RELEASE-NOTES.md).
+
 **The safe way back from 31.3.** Load this build first if your 259e has run any 31.3 firmware and you want to return to 31.2.
 
 **Based on:** Buchla 259E firmware **31.2** (`259E_312.hex`, 11/26/2024, sha256

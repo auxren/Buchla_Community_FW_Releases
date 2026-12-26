@@ -1,5 +1,8 @@
 # Known issues — 259e 31.2C10
 
+> **This build ignores MIDI from a 225e.** Notes, pitch bend and fine tune sent by a 225e over the bus do nothing. Preset changes work.
+> Fixed in [31.2C11](../31.2C11/RELEASE-NOTES.md).
+
 The [known issues of 31.2C9](../31.2C9/KNOWN-ISSUES.md) apply here too. In addition:
 
 - **Load this build first after 31.3.** It cannot bring back presets that an older firmware has already erased.

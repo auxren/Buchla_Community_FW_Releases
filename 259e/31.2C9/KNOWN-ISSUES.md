@@ -1,5 +1,8 @@
 # Known issues and behaviour that is unchanged from Buchla's 31.2
 
+> **This build ignores MIDI from a 225e.** Notes, pitch bend and fine tune sent by a 225e over the bus do nothing. Preset changes work.
+> Fixed in [31.2C11](../31.2C11/RELEASE-NOTES.md).
+
 ## Going back to 31.2C3 or earlier
 - The memory for the Twisted / Original choice now holds **752** changes (31.2C3: 1008), because the last 256 bytes of its area hold the eight
   calibration slots. A module that has already made more than 752 changes on 31.2C3 may, after loading this build, forget its
