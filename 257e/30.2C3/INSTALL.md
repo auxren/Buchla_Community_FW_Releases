@@ -40,6 +40,5 @@ Compare the files with `SHA256SUMS`:
 `shasum -a 256 -c SHA256SUMS`
 
 ## Going back
-To return to 30.2C2, load the files from the [30.2C2 folder](../30.2C2/INSTALL.md) the same way. To return to stock, reflash Buchla's
-own 257E 30.2 the same way. Note that Buchla's file includes the loader area described above; loading it from a card has not been
-tried by us.
+
+**Do not use the raw factory 257Ev302.hex for card rollback.** It includes the loader region. Use only a verified application-only 30.2 rollback image that excludes data below `0x80008000`. Back up presets beforehand. If you do not have that image, defer the update. The rollback has been checked in software only.

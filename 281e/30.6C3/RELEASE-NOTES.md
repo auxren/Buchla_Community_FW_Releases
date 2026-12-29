@@ -1,5 +1,7 @@
 # 281e Quad Function Generator — Community firmware 30.6C3 (release candidate 3)
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** A held bus can freeze the module. This build also lacks the C4 load self-check. See [30.6C4](../30.6C4/RELEASE-NOTES.md).
+
 **Based on:** Buchla 281E firmware **30.6** (`281E_306.hex`, Buchla download dated 2025-06-02, sha256
 `fd87df27bef5ee1d59e532c18ca8edb59aa8107b4ebc10b42b022781ab711fcb`), through the community build
 [30.6C1](../30.6C1/RELEASE-NOTES.md), whose five fixes it contains unchanged. Everything not listed under [Fixed bugs](FIXED-BUGS.md)

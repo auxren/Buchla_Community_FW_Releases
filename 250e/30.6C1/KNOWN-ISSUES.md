@@ -1,5 +1,7 @@
 # Known issues and behaviour that is unchanged from Buchla's 30.6b1
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** Missing the current Copy/Exchange range check. See [30.6C2](../30.6C2/RELEASE-NOTES.md).
+
 ## Not yet run on hardware
 This release candidate has not been flashed to a module. It was checked in the lab only. The first thing to find out on a
 real 250e is whether the encoder behaves cleanly at slow speed after this change (see the next item) and whether fast

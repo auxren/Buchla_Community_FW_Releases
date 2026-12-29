@@ -1,5 +1,7 @@
 # Known issues and behaviour that is unchanged from Buchla's 31.0b1
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** Missing the current Copy/Exchange range check. See [31.0C3](../31.0C3/RELEASE-NOTES.md).
+
 ## Bus RECALL / SAVE / BACKUP / RESTORE need a "polling complete" message after power-up
 This is Buchla's original behaviour and is **not** changed in 31.0C1. The 272e only acts on RECALL, SAVE, BACKUP and RESTORE
 received over the 200e bus once it has received the *polling complete* frame (`04 00 22 14 FF`) since power-up.

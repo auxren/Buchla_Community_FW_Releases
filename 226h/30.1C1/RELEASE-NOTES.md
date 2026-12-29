@@ -1,5 +1,7 @@
 # 226h Control Voltage Processor — Community firmware 30.1C1 (release candidate 1)
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** Missing the current Copy/Exchange range check. See [30.1C2](../30.1C2/RELEASE-NOTES.md).
+
 **Based on:** Buchla 226H firmware **30.1** (`226Hv301.hex`, Buchla download dated 2019-06-04, sha256
 `4944b09e5dda909ead7d4f45b5d4b04c1571d4680d8a82bcf71b99671a2c01b6`).
 Everything not listed under [Fixed bugs](FIXED-BUGS.md) is byte-for-byte Buchla's 30.1. The version this build reports

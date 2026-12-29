@@ -1,5 +1,7 @@
 # Known issues and behaviour that is unchanged from Buchla's 32.3
 
+> **Bench candidate only.** The supplied card is v1 (64 KB). Utility analysis indicates v2 for this processor. Physical compatibility of these routes has not been confirmed. Defer routine installation pending loader testing.
+
 ## Encoder is ignored during long operations
 While the module is busy with a save, load or transfer, encoder clicks are deliberately discarded (not queued), and the position tracking can shift by one transition afterwards. This is Buchla's design and is unchanged.
 

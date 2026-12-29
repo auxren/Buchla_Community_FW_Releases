@@ -1,5 +1,7 @@
 # Installing 259e 31.3C1
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** Ignores MIDI from the 225e. See [31.3C2](../31.3C2/RELEASE-NOTES.md).
+
 > **This build ignores MIDI from a 225e.** Notes, pitch bend and fine tune sent by a 225e over the bus do nothing. Preset changes work.
 > Fixed in [31.3C2](../31.3C2/RELEASE-NOTES.md).
 

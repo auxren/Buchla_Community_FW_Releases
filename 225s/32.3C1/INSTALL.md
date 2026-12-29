@@ -1,5 +1,7 @@
 # Installing 225s 32.3C1
 
+> **Bench candidate only.** The supplied card is v1 (64 KB). Utility analysis indicates v2 for this processor. Physical compatibility of these routes has not been confirmed. Defer routine installation pending loader testing.
+
 **Before you start:** take a BACKUP of your presets if your system has any, and keep Buchla's own 32.3 (`225Sv323_Primo.hex` from buchla.com) on hand so you can go back. Do not flash while the 200e system is under power if your tool warns you not to.
 
 **Never program the module's chip directly with a debug adapter** (a Silicon Labs USB Debug Adapter with SiUtil or the

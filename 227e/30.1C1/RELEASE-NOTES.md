@@ -1,5 +1,7 @@
 # 227e System Interface — Community firmware 30.1C1 (release candidate 1)
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** Missing the current Copy/Exchange range check. See [30.1C2](../30.1C2/RELEASE-NOTES.md).
+
 **Based on:** Buchla firmware **30.1** (`227Ev301.hex`, file dated 2019-06-04 on buchla.com/download, sha256
 `368d5da765abdf7823179a552f20ab1ae51cb79feb89429cd41d95f427eb6d29`).
 Everything not listed under [Fixed bugs](FIXED-BUGS.md) is byte-for-byte Buchla's 30.1. The version this build reports

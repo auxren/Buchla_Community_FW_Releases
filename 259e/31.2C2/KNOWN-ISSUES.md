@@ -1,5 +1,7 @@
 # Known issues and behaviour that is unchanged from Buchla's 31.2
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** After any 31.3, loading this directly erases all 30 presets and factory calibration. Use [31.2C10](../31.2C10/RELEASE-NOTES.md) or [31.2C11](../31.2C11/RELEASE-NOTES.md) first. See [31.3C2](../31.3C2/RELEASE-NOTES.md).
+
 ## The Original-table mode has been run on one module only
 The power-up selection and the Original-table mode are new in 31.2C2 and have been flashed and checked on one 259e
 (2026-10-20). Reports from other modules are welcome, in particular what the timbre LEDs show for a, b and c in Original

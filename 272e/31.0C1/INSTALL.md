@@ -1,5 +1,7 @@
 # Installing 272e 31.0C1
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** Missing the current Copy/Exchange range check. See [31.0C3](../31.0C3/RELEASE-NOTES.md).
+
 **Before you start:** keep Buchla's own 31.0b1 (or the version you run today) on hand so you can go back. Do not flash while the
 200e system is under power if your tool warns you not to.
 

@@ -1,5 +1,7 @@
 # Known issues and behaviour that is unchanged from Buchla's 30.5A
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** Missing the current Copy/Exchange range check. See [30.5AC3](../30.5AC3/RELEASE-NOTES.md).
+
 ## Buttons: two presses close together
 A second button pressed within about 11 ms of the first can erase the first press, and two button events inside the same pass of the
 main program can overwrite each other. This is Buchla's original behaviour and is unchanged.

@@ -1,5 +1,7 @@
 # Known issues and behaviour that is unchanged from Buchla's 30.9
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** Missing the current Copy/Exchange range check. See [30.9C2](../30.9C2/RELEASE-NOTES.md).
+
 ## Encoder chatter on a detent edge
 The encoder still has no debounce of its own. Contact chatter exactly on a click boundary can produce pairs of opposite clicks and extra display redraws (visible as flicker). This fix removes the lost clicks, not the chatter. A change to this would alter when backward clicks register, so it is left for a later release after a feel check.
 

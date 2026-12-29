@@ -1,5 +1,7 @@
 # Known issues and behaviour that is unchanged from Buchla's 30.7
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** Missing the C6 bus and sequencer protections. See [30.7C6](../30.7C6/RELEASE-NOTES.md).
+
 ## Test status: what has and has not run on hardware
 This is a pre-release (release candidate). Be clear about how little of it has been tried on a real module.
 

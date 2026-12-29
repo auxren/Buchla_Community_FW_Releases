@@ -1,5 +1,7 @@
 # Installing 281e 30.6C1
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** A held bus can freeze the module. This build also lacks the C4 load self-check. See [30.6C4](../30.6C4/RELEASE-NOTES.md).
+
 **Before you start:**
 - Read the version your module announces (see [Reading the version](#reading-the-version)). Install only on a 281e that reports
   **30.6** or **30.2** (or this build). **Do not install on a 281h** (Buchla's 30.6b builds) or on a module that reports anything else.

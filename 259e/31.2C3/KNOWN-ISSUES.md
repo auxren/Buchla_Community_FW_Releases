@@ -1,5 +1,7 @@
 # Known issues and behaviour that is unchanged from Buchla's 31.2
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** After any 31.3, loading this directly erases all 30 presets and factory calibration. Use [31.2C10](../31.2C10/RELEASE-NOTES.md) or [31.2C11](../31.2C11/RELEASE-NOTES.md) first. See [31.3C2](../31.3C2/RELEASE-NOTES.md).
+
 ## Going back
 If you prefer the old behaviour, power up holding SHAPE for Twisted; 31.2C2 (choice at every power-up) or Buchla's 31.2 can
 be reflashed. The stored byte lives in the calibration area and is ignored by those builds.

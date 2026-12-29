@@ -1,5 +1,7 @@
 # 272e Polyphonic Tuner — Community firmware 31.0C1 (release candidate 1)
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** Missing the current Copy/Exchange range check. See [31.0C3](../31.0C3/RELEASE-NOTES.md).
+
 **Based on:** Buchla 272E firmware **31.0b1** (`272Ev310b1.hex`, sha256 `dd2695636cf38f575ed385cc1824752ddb19760ce741eb8dc165f140aa143a21`).
 Everything not listed under [Fixed bugs](FIXED-BUGS.md) is byte-for-byte Buchla's 31.0b1. The version this build reports
 (key code 22 and the module announcement on the bus) is **31.0C1**; the number is Buchla's version followed by `C` (a community build made with Claude) and a revision number, so the module always says what it is based on.

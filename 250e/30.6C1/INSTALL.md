@@ -1,5 +1,7 @@
 # Installing 250e 30.6C1
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** Missing the current Copy/Exchange range check. See [30.6C2](../30.6C2/RELEASE-NOTES.md).
+
 **Before you start:** take a BACKUP of your presets, and keep Buchla's own 250E firmware (from buchla.com) on hand so you can
 go back. This release candidate has not been run on a module before; flash it only if you are comfortable reflashing the
 module if something is wrong. Do not flash while the 200e system is under power if your tool warns you not to.

@@ -1,5 +1,7 @@
 # Known issues and behaviour that is unchanged from Buchla's 30.1
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** Missing the current Copy/Exchange range check. See [30.1C2](../30.1C2/RELEASE-NOTES.md).
+
 ## Key responsiveness
 Key presses can still wait a short time (up to a bit over half a millisecond, longer while the display is being updated) before they are read. This is
 unchanged. Only hangs are fixed, not response time.

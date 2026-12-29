@@ -1,5 +1,7 @@
 # Installing 252e 30.2C1
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** Missing the current Copy/Exchange range check. See [30.2C2](../30.2C2/RELEASE-NOTES.md).
+
 **Before you start:** take a BACKUP of your presets and keep Buchla's own 252E 30.2 (from buchla.com) on hand so you can go back.
 This candidate has not run on hardware yet; flash it only on a module you can afford to reflash. Do not flash while the 200e system
 is under power if your tool warns you not to.

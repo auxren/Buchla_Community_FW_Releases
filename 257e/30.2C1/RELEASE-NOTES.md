@@ -1,5 +1,7 @@
 # 257e Control Voltage Processor — Community firmware 30.2C1 (release candidate 1)
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** Missing the current Copy/Exchange range check. See [30.2C2](../30.2C2/RELEASE-NOTES.md).
+
 **Based on:** Buchla 257E firmware **30.2** (`257Ev302.hex`, Buchla download dated 2019-06-04, sha256
 `17bf45b0c5fc73d7663d7d16d8bc3c9be57b17061abff8f250becbdc0d0e860c`).
 The application is byte-for-byte Buchla's 30.2 except for what is listed under [Fixed bugs](FIXED-BUGS.md). The version this build

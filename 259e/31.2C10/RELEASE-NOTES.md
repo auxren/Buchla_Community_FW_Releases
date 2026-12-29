@@ -1,5 +1,7 @@
 # 259e Twisted Waveform Generator — Community firmware 31.2C10 (release candidate 10)
 
+> **Recovery only.** This is the hardware-tested way back from 31.3. It ignores MIDI from a 225e. [31.2C11](../31.2C11/RELEASE-NOTES.md) includes the MIDI fix and still awaits a hardware test.
+
 > **This build ignores MIDI from a 225e.** Notes, pitch bend and fine tune sent by a 225e over the bus do nothing. Preset changes work.
 > Fixed in [31.2C11](../31.2C11/RELEASE-NOTES.md).
 

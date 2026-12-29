@@ -1,5 +1,7 @@
 # 281e Quad Function Generator — Community firmware 30.6C4 (release candidate 4)
 
+> **Use the distributed card image for the tested record order.** Repacking the HEX can lose interruption protection. Verify both processors separately. The factory utility route remains untested.
+
 **Based on:** Buchla 281E firmware **30.6** (`281E_306.hex`, Buchla download dated 2025-06-02, sha256
 `fd87df27bef5ee1d59e532c18ca8edb59aa8107b4ebc10b42b022781ab711fcb`), through the community builds
 [30.6C1](../30.6C1/RELEASE-NOTES.md) and [30.6C3](../30.6C3/RELEASE-NOTES.md), whose fixes, curve shapes and panel light changes it

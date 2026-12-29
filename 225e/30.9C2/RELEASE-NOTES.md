@@ -1,5 +1,7 @@
 # 225e MIDI Decoder / Preset Manager (MIDI processor, 225E) — Community firmware 30.9C2 (release candidate 2)
 
+> **Bench candidate only.** The supplied card is v1 (64 KB). Utility analysis indicates v2 for this processor. Physical compatibility of these routes has not been confirmed. Defer routine installation pending loader testing.
+
 **Based on:** Buchla firmware **30.9** (`225E_309_MIDI.hex`, file dated 2025-06-02 on buchla.com/download, sha256
 `95ab5c4385e77b31525c99b65c6144929aa1e93f425e80b8015231e4b774f3d6`).
 Everything not listed under [Fixed bugs](FIXED-BUGS.md) is byte-for-byte Buchla's 30.9. The version this build reports

@@ -1,5 +1,7 @@
 # Known issues and behaviour that is unchanged from Buchla's 30.1
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** Missing the current Copy/Exchange range check. See [30.1C2](../30.1C2/RELEASE-NOTES.md).
+
 ## Not yet run on hardware
 This candidate has been checked in the lab only and has never run on a module. Items listed under "Not yet run on hardware" in
 the [release notes](RELEASE-NOTES.md) are still to be completed.

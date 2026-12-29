@@ -1,5 +1,7 @@
 # 251e Quad Sequential Voltage Source — Community firmware 30.7C1 (release candidate 1)
 
+> **WITHDRAWN · Do not flash 30.7C1 or 0.rc.1.** The CV output can snap to zero and stop increasing past 2 V with a worn encoder. Files removed from the current branch. The checksums identify existing copies. See [30.7C6](../30.7C6/RELEASE-NOTES.md).
+
 **Based on:** Buchla 251E firmware **30.7** (`251Ev307.hex`, Buchla download dated 2019-06-04, sha256
 `68e7261af629b332f77c3eaad8ed06c86af1ed7a48d1d5be6a545800b3a7dab2`).
 Everything not listed under [Fixed bugs](FIXED-BUGS.md) is byte-for-byte Buchla's 30.7. The version this build reports

@@ -1,5 +1,7 @@
 # 251e Quad Sequential Voltage Source — Community firmware 30.7C2 (release candidate 2)
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** Missing the C6 bus and sequencer protections. See [30.7C6](../30.7C6/RELEASE-NOTES.md).
+
 **Based on:** Buchla 251E firmware **30.7** (`251Ev307.hex`, Buchla download dated 2019-06-04, sha256
 `68e7261af629b332f77c3eaad8ed06c86af1ed7a48d1d5be6a545800b3a7dab2`).
 Everything not listed under [Fixed bugs](FIXED-BUGS.md) is byte-for-byte Buchla's 30.7. The version this build reports

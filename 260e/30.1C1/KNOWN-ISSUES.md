@@ -1,5 +1,7 @@
 # Known issues and behaviour that is unchanged from Buchla's 30.1
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** Missing the current Copy/Exchange range check. See [30.1C2](../30.1C2/RELEASE-NOTES.md).
+
 ## A long press blocks the panel briefly
 While the module is sending the message that a long press triggers, the display scan and button scan wait for it to finish
 (about one to three and a half milliseconds on a healthy bus). This is Buchla's original behaviour and is unchanged; only the

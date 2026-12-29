@@ -1,5 +1,7 @@
 # Installing 226h 30.1C1
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** Missing the current Copy/Exchange range check. See [30.1C2](../30.1C2/RELEASE-NOTES.md).
+
 **Before you start:** keep Buchla's own 226H 30.1 (from buchla.com) on hand so you can go back. This candidate has not run on
 hardware yet; flash it only on a module you can afford to reflash. Do not flash while the 200e system is under power if your tool
 warns you not to.

@@ -1,5 +1,7 @@
 # Known issues and behaviour that is unchanged from Buchla's 30.7
 
+> **WITHDRAWN · Do not flash 30.7C1 or 0.rc.1.** The CV output can snap to zero and stop increasing past 2 V with a worn encoder. Files removed from the current branch. The checksums identify existing copies. See [30.7C6](../30.7C6/RELEASE-NOTES.md).
+
 ## Not yet run on hardware
 This candidate has been checked in the lab only and has never run on a module. Items listed under "Not yet run on hardware" in
 the [release notes](RELEASE-NOTES.md) are still to be completed.

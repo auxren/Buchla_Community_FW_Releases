@@ -1,5 +1,7 @@
 # 252e Polyphonic Rhythm Generator — Community firmware 30.2C1 (release candidate 1)
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** Missing the current Copy/Exchange range check. See [30.2C2](../30.2C2/RELEASE-NOTES.md).
+
 **Based on:** Buchla 252E firmware **30.2** (`252Ev302.hex`, Buchla download dated 2019-06-04, sha256
 `c159c03beeded16e2e1eee45a38529ec98174b6725715a91167ed6f4fdde64a6`).
 Everything not listed under [Fixed bugs](FIXED-BUGS.md) is byte-for-byte Buchla's 30.2. The version this build reports

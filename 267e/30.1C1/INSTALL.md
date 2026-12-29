@@ -1,5 +1,7 @@
 # Installing 267e 30.1C1
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** Missing the current Copy/Exchange range check. Never install over 30.2. See [30.1C2](../30.1C2/RELEASE-NOTES.md).
+
 ## Check your version first
 Hold the 267e's **Remote Enable** button for a few seconds with a preset manager polling the bus: the module announces its
 version and the preset manager shows it.

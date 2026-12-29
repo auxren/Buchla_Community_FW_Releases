@@ -1,5 +1,7 @@
 # Installing 267e 30.1C2
 
+> **Manual installation only on confirmed 30.1 systems.** If the version is unknown or 30.2, stop. There is no archived 30.2 rollback. Loading erases presets.
+
 ## Check your version first
 Hold the 267e's **Remote Enable** button for a few seconds with a preset manager polling the bus: the module announces its
 version and the preset manager shows it.

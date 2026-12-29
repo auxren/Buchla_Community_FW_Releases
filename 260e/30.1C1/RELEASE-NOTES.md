@@ -1,5 +1,7 @@
 # 260e Duophonic Pitch Class Generator — Community firmware 30.1C1 (release candidate 1)
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** Missing the current Copy/Exchange range check. See [30.1C2](../30.1C2/RELEASE-NOTES.md).
+
 **Based on:** Buchla firmware **30.1** (`260Ev301.hex`, file dated 2019-06-04 on buchla.com/download, sha256
 `c49fcc17d0647a30803f3544c573065a4ab9772aa12d21caef663c6afe0075b6`).
 Everything not listed under [Fixed bugs](FIXED-BUGS.md) is byte-for-byte Buchla's 30.1. The version this build reports

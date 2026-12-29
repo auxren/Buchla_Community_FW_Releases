@@ -1,5 +1,7 @@
 # Installing 259e 31.2C9.1 (experimental)
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** After any 31.3, loading this directly erases all 30 presets and factory calibration. Use [31.2C10](../31.2C10/RELEASE-NOTES.md) or [31.2C11](../31.2C11/RELEASE-NOTES.md) first. This build also ignores MIDI from a 225e. See [31.3C2](../31.3C2/RELEASE-NOTES.md).
+
 > **This build ignores MIDI from a 225e.** Notes, pitch bend and fine tune sent by a 225e over the bus do nothing. Preset changes work.
 > Fixed in [31.2C11](../31.2C11/RELEASE-NOTES.md), which does not have the wider WARP range.
 

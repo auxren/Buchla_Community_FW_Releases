@@ -1,5 +1,7 @@
 # Known issues and behaviour that is unchanged from Buchla's 30.1
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** Missing the current Copy/Exchange range check. See [30.1C2](../30.1C2/RELEASE-NOTES.md).
+
 ## Blips shorter than about 11 ms are ignored
 The panel only looks at the buttons every 10.7 ms. A contact blip shorter than that is never seen. This is intended (it keeps noise out) and unchanged.
 

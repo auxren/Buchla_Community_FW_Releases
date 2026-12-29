@@ -1,5 +1,7 @@
 # Known issues and behaviour that is unchanged from Buchla's 30.6
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** A held bus can freeze the module. This build also lacks the C4 load self-check. See [30.6C4](../30.6C4/RELEASE-NOTES.md).
+
 ## Shaped presets and older firmware
 A preset saved with a generator on LOG or EXP is misread by 30.6C1 and by Buchla's firmware: that generator's light goes dark and it
 no longer cycles. Set shapes back to LIN and save before going back; see [INSTALL.md](INSTALL.md#rollback-caveat-set-shapes-back-to-lin-first).

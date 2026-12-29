@@ -1,5 +1,7 @@
 # 210e Control & Signal Router — Community firmware 30.5AC1 (release candidate 1)
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** Missing the current Copy/Exchange range check. See [30.5AC3](../30.5AC3/RELEASE-NOTES.md).
+
 **Based on:** Buchla firmware **30.5A** (`210Ev305A_SSM.hex`, file dated 2024-07-16 on buchla.com/download, sha256
 `1a1334cf957cde9a12ab5768a6d75f947c6266611b275cf75da6119643c66362`).
 Everything not listed under [Fixed bugs](FIXED-BUGS.md) is byte-for-byte Buchla's 30.5A. The version this build reports

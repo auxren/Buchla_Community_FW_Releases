@@ -1,5 +1,7 @@
 # Installing 251e 30.7C3
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** Missing the C6 bus and sequencer protections. See [30.7C6](../30.7C6/RELEASE-NOTES.md).
+
 **Before you start:** take a BACKUP of your presets (take the 251e out of Remote Enable first, see
 [KNOWN-ISSUES.md](KNOWN-ISSUES.md)) and keep Buchla's own 251E 30.7 (from buchla.com) and, if you want the knob fixes only, the
 earlier [30.7C2](../30.7C2/INSTALL.md) on hand so you can go back. This is a pre-release; flash it only on a module you can afford to

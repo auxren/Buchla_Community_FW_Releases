@@ -1,5 +1,7 @@
 # Known issues and behaviour that is unchanged from Buchla's 30.6
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** A held bus can freeze the module. This build also lacks the C4 load self-check. See [30.6C4](../30.6C4/RELEASE-NOTES.md).
+
 ## The module can freeze while sending a reply if another device holds the bus
 When the module sends a reply on the bus (for example its answer to a query from a preset manager) and another device interferes
 and holds the bus, the module waits for the bus to come free with no time limit. While it waits, its panel and bus handling stop.

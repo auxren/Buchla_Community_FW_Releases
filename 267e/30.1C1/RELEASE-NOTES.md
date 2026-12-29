@@ -1,5 +1,7 @@
 # 267e Dual Random Voltage Generator: Community firmware 30.1C1 (release candidate 1)
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** Missing the current Copy/Exchange range check. Never install over 30.2. See [30.1C2](../30.1C2/RELEASE-NOTES.md).
+
 **Based on:** Buchla firmware **30.1** (`267Ev301.hex`, sha256 `3d9294f79fbae5b51c57e4ca82aa5ac21f11adfec426130a256b6f5b8f76ce3f`).
 Everything not listed under [Fixed bugs](FIXED-BUGS.md) is byte-for-byte Buchla's 30.1. The version this build reports
 (the module's version announcement on the bus) is **30.1C1**; the number is Buchla's version followed by `C` (a community build

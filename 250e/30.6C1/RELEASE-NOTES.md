@@ -1,5 +1,7 @@
 # 250e Dual Arbitrary Function Generator — Community firmware 30.6C1 (release candidate 1)
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** Missing the current Copy/Exchange range check. See [30.6C2](../30.6C2/RELEASE-NOTES.md).
+
 **Based on:** Buchla 250E firmware **30.6b1** (`250Ev306b1.hex`, 2019-06-04, a Buchla beta, sha256
 `b388f9b0cd7a7f739838ccb1010252c27daa2df46db1e3b7208f74d1d3cd2a2e`).
 Everything not listed under [Fixed bugs](FIXED-BUGS.md) is byte-for-byte Buchla's 30.6b1. The version this build reports

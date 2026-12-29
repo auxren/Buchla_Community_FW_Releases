@@ -1,5 +1,7 @@
 # 259e Twisted Waveform Generator — Community firmware 31.2C3 (release candidate 3)
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** After any 31.3, loading this directly erases all 30 presets and factory calibration. Use [31.2C10](../31.2C10/RELEASE-NOTES.md) or [31.2C11](../31.2C11/RELEASE-NOTES.md) first. See [31.3C2](../31.3C2/RELEASE-NOTES.md).
+
 > **Do not load this build on a module that has run any 31.3 firmware** (Buchla's 31.3 or community 31.3C1). It would erase all 30 presets and
 > the factory calibration. Load [31.2C10](../31.2C10/RELEASE-NOTES.md) first.
 

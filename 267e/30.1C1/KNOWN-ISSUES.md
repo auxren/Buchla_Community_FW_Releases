@@ -1,5 +1,7 @@
 # Known issues and behaviour that is unchanged from Buchla's 30.1
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** Missing the current Copy/Exchange range check. Never install over 30.2. See [30.1C2](../30.1C2/RELEASE-NOTES.md).
+
 ## Do not install over 30.2
 Some 267e modules carry firmware 30.2, which Buchla has not published and which we do not have. This build is based on 30.1 and
 replaces whatever is on the module. If your module reports 30.2, keep it. The one module this build has been loaded on reported

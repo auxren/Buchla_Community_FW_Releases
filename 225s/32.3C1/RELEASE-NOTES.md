@@ -1,5 +1,7 @@
 # 225e MIDI Decoder / Preset Manager (storage/card processor, 225S) — Community firmware 32.3C1 (release candidate 1)
 
+> **Bench candidate only.** The supplied card is v1 (64 KB). Utility analysis indicates v2 for this processor. Physical compatibility of these routes has not been confirmed. Defer routine installation pending loader testing.
+
 **Based on:** Buchla firmware **32.3** (`225Sv323_Primo.hex`, file dated 2019-06-04 on buchla.com/download, sha256
 `f651a8bf58f13c001bb7ac46a3d6fdefd95282d863e13c7cb6657f769efdec3d`).
 Everything not listed under [Fixed bugs](FIXED-BUGS.md) is byte-for-byte Buchla's 32.3. The version this build reports

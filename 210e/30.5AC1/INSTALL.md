@@ -1,5 +1,7 @@
 # Installing 210e 30.5AC1
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** Missing the current Copy/Exchange range check. See [30.5AC3](../30.5AC3/RELEASE-NOTES.md).
+
 **Before you start:** take a BACKUP of your presets if your system has any, and keep Buchla's own 30.5A (`210Ev305A_SSM.hex` from buchla.com) on hand so you can go back. Do not flash while the 200e system is under power if your tool warns you not to.
 
 **Never program the module's chip directly with a debug adapter** (a Silicon Labs USB Debug Adapter with SiUtil or the

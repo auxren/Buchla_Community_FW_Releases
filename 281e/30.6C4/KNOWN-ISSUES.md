@@ -1,5 +1,7 @@
 # Known issues and behaviour that is unchanged from Buchla's 30.6
 
+> **Use the distributed card image for the tested record order.** Repacking the HEX can lose interruption protection. Verify both processors separately. The factory utility route remains untested.
+
 ## New with 30.6C4
 
 ### A message that keeps being refused or colliding is dropped

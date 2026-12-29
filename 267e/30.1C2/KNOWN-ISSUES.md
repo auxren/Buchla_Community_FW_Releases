@@ -1,5 +1,7 @@
 # Known issues and behaviour that is unchanged from Buchla's 30.1
 
+> **Manual installation only on confirmed 30.1 systems.** If the version is unknown or 30.2, stop. There is no archived 30.2 rollback. Loading erases presets.
+
 ## Do not install over 30.2
 Some 267e modules carry firmware 30.2, which Buchla has not published and which we do not have. This build is based on 30.1 and
 replaces whatever is on the module. If your module reports 30.2, keep it. The one module 30.1C1 was loaded on reported

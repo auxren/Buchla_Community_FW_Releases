@@ -1,5 +1,7 @@
 # Known issues and behaviour that is unchanged from Buchla's 30.2
 
+> **Archived 2026-12-29. Do not install from these historical instructions.** Missing the current Copy/Exchange range check. See [30.2C2](../30.2C2/RELEASE-NOTES.md).
+
 ## The fixes have not been exercised on hardware
 The build loads, the module runs and reports the new version. The three fixes were checked in the lab only.
 
